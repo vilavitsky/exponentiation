@@ -2,11 +2,11 @@
 # see: https://developers.google.com/idx/guides/customize-idx-env
 { pkgs, ... }: {
   # Which nixpkgs channel to use.
-  channel = "stable-23.11"; # or "unstable"
+  channel = "unstable"; # or "unstable"
   # Use https://search.nixos.org/packages to find packages
   packages = [
-    pkgs.go
-    pkgs.nodejs_20
+    pkgs.go_latest
+    pkgs.nodejs_22
     pkgs.nodePackages.nodemon
   ];
   # Sets environment variables in the workspace
@@ -16,6 +16,7 @@
     extensions = [
       "golang.go"
       "google.gemini-cli-vscode-ide-companion"
+      "ms-ceintl.vscode-language-pack-ru"
     ];
     workspace = {
       onCreate = {

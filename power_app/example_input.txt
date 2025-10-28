@@ -1,0 +1,22 @@
+# Example input file for power application
+# Each line contains a base and exponent separated by space
+
+# Integer calculations
+2 3
+5 2
+10 0
+
+# Float calculations
+2.5 2
+4 0.5
+9 0.5
+
+# Negative exponents
+2 -3
+10 -2
+
+# Complex numbers (if supported)
+# Note: Complex numbers in file input should be quoted in actual usage
+
+# Large numbers
+123 2
